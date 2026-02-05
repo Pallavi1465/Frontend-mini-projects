@@ -1,0 +1,57 @@
+*{
+    padding:0px;
+    margin : 0px;
+}
+button{
+    height: 70px;
+    width: 70px;
+    border-radius: 7px;
+    margin: 2.5px;
+    background-color: rgba(128, 128, 128, 0.885);
+    color : white;
+    font-size: larger;
+    
+
+
+}
+.result{
+    height: 80px;
+    width : 304px;
+    border: 2px, white,solid;
+    border-radius: 7px;
+    margin-top : 50px;
+    display: flex;
+    align-items: stretch;
+    font-size: 40px;
+    color: white;
+}
+.buttons{
+    margin-top: 2px;
+    
+}
+h1{
+    display: flex;
+    justify-content: center;  
+    align-items: center; 
+    font-size: 50px; 
+    margin-top: 2px; 
+    color: white; 
+
+}
+.calci{
+    padding-left: 635px;
+    margin-top: 70px;
+}
+body{
+    background-color: black;
+}
+#o{
+    background-color: rgba(255, 166, 0, 0.852);
+}
+button:hover{
+    background-color: rgba(128, 128, 128, 0.988);
+}
+#o:hover{
+    background-color: rgba(255, 166, 0, 0.986);
+}
+

@@ -1,0 +1,65 @@
+*{
+    padding: 0px;
+    margin : 0px;
+}
+body{
+    text-align: center;
+    background-image: url(tic-tac-toe-seamless-background-on-dark-blue-illustration-vector.jpg);
+
+}
+h1{
+    color : black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family :'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 5px;
+    font-size: 50px;
+    color: white;
+    
+}
+ button{
+    height : 100px;
+    width : 100px;
+    border-radius: 10px;
+    background-color: #ffffc7;
+    color: red;
+    font-size: 50px;
+}
+.container{
+    margin-top: 85px;
+    display: grid;
+    grid-template-columns: repeat(3,100px); 
+    grid-template-rows: repeat(3,100px);
+    gap : 5px;
+    justify-content: center;
+    
+} 
+
+#resbut{
+    height : 50px;
+    width: 90px;
+    background-color: white;
+    color: black;
+    font-size: small;
+    margin-top: 15px;
+    margin-top: 30px;
+
+}
+#resbut:hover{
+    background-color: #ffffc7;
+    
+}
+.msg-con{
+    height : auto;
+    width : auto;
+    margin-top: 20px;
+    color: green;
+    background-color: #ffffc7;
+    font-size: 25px;
+    border-radius: 5px;
+    padding: 3px;
+
+}
+
+

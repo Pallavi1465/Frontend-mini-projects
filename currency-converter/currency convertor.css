@@ -1,0 +1,47 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: pink;
+
+}
+.container{
+    background-color: lightyellow;
+    padding: 2rem;
+    
+}
+.amount{
+    margin-top: 1rem;
+}
+input,button,select{
+    width : 100%;
+    border-radius: 2rem;
+
+}
+.dropdown{
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.msg{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+button{
+    background-color: lightcoral;
+    color: white;
+    height : 2rem;
+    font-size: medium;
+}
+input{
+    height: 1.5rem;
+    margin-top: 1rem;
+}
+
+    

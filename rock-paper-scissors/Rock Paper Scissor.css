@@ -1,0 +1,73 @@
+*{
+    padding : 0px;
+    margin : 0px
+}
+h1{
+    height : 5rem;
+    background-color: brown;
+    color : white;
+    text-align: center;
+    line-height: 5rem;
+    border : black 5px solid;
+    font-size: xx-large;
+
+}
+.image{
+      height : 200px;
+      width : 200px;
+      border-radius: 50%;
+}
+img{
+    height : 170px;
+    width : 170px;
+    object-fit: cover;
+    border-radius : 50%;
+    
+}
+.image:hover{
+    background-color: brown;
+    cursor: pointer;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.images{
+    display : flex;
+    justify-content: center;
+    margin-top: 5rem;
+}
+.scoreboard{
+    display : flex;
+    justify-content: center;
+    gap: 3rem;    
+}
+.computer{
+    font-size: 3rem;
+}
+.user{
+    font-size: 3rem;
+}
+#userscore{
+    font-size: 4rem;
+}
+#compscore{
+    font-size: 4rem;
+}
+.msgContainer{
+    margin-top: 5rem;
+    text-align: center;
+}
+#msg{
+    font-size: 3rem;
+    background-color: brown;
+    color : white;
+    display: inline;
+    padding : 1rem;
+    border-radius: 25px;
+    border : black 2px solid;
+
+}
+
+
+

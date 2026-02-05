@@ -1,0 +1,34 @@
+button{
+    margin-top: 10px;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+    background-color: #f0f0f0;
+}
+.container{
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+input{
+    padding: 2px;
+    width: 250px;
+    height:25px;
+    font-weight: bold;
+}
+#output{
+    font-size: larger;
+    font-weight: bold;
+}
+button{
+    color: white;
+    background-color: blue;
+}
+button:hover{
+    background-color: rgb(141, 141, 214);
+}
